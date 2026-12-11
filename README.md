@@ -13,3 +13,7 @@ the user's uploaded documents.
 ## Development
 
 Currently exploring the project structure and development workflow.
+
+## Current Status
+
+Project setup and Git workflow learning completed.
