@@ -9,4 +9,3 @@ their personal documents.
 Build an application using Retrieval-Augmented
 Generation (RAG) to answer questions based on
 the user's uploaded documents.
-
