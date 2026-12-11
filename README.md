@@ -10,6 +10,3 @@ Build an application using Retrieval-Augmented
 Generation (RAG) to answer questions based on
 the user's uploaded documents.
 
-## Development
-
-Currently exploring the project structure and development workflow.
