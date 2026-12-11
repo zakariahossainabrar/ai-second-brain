@@ -1,0 +1,17 @@
+
+# IntelliJ IDEA
+.idea/
+
+# Maven build output
+target/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Log files
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
